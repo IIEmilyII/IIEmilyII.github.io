@@ -1,0 +1,66 @@
+
+h1{
+    color:rgb(244, 247, 247);
+    background-color:rgb(37, 45, 204);
+    font-size: 15vh;
+    text-align: center;
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: rgb(246, 246, 247);
+    text-decoration-thickness: 10px;
+    text-transform: uppercase;
+    letter-spacing: 40px;
+    line-height: 1.8;
+}
+h2{
+    color:rgb(20, 51, 225);
+    font-size: 8vh;
+    text-align: left;
+    text-indent: 10px;
+    text-shadow: 10px 10px 5px rgb(247, 241, 241);
+    text-decoration-line: underline;
+    text-decoration-color: rgb(64, 20, 239);
+     font-family: 'Cinzel Decorative', cursive;
+     font-style: bold;
+
+}
+p{
+    color:rgb(0, 30, 255);
+    font-size: 7vh;
+    text-align: center;
+    margin-right:40px;
+    margin-left:40px;
+}
+#heading-one{
+    color:rgb(251, 251, 251);
+}
+.text-color-yellow{
+    color:yellow;
+}
+.primary-color{
+    color:rgb(37, 204, 148);
+}
+.primary-color-background{
+    background-color:rgb(37, 51, 204);
+}
+body{
+    background-image: url("../../Image/texture background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+}
+a{
+    color:rgb(37, 51, 204);
+    text-decoration: none;
+    background-color: rgb(246, 249, 248);
+    padding: 15px 20px 15px 20px;
+    border: 5px solid rgb(37, 51, 204);
+}
+a:hover{
+    color:rgb(246, 249, 248);
+    background-color: rgb(37, 51, 204);
+    border: 5px solid rgb(237, 16, 16);
+}
+
+
+    
