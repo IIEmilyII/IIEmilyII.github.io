@@ -1,4 +1,38 @@
 
+/* navbar styling */
+/* Reset default margins so the navbar sits flush at the top */
+body {
+  margin: 0;
+}
+
+.navbar {
+  background-color: #333;
+  width: 100%;
+}
+
+.nav-links {
+  list-style: none;      /* Removes bullet points */
+  margin: 0;
+  padding: 0;
+  display: flex;         /* Aligns links horizontally */
+  justify-content: center; /* Centers the links */
+  gap: 20px;             /* Adds space between links */
+}
+
+.nav-links a {
+  display: block;
+  color: white;
+  text-decoration: none; /* Removes underlines */
+  padding: 15px 10px;
+  font-family: sans-serif;
+}
+
+.nav-links a:hover {
+  background-color: #555;
+}
+
+
+
 h1{
     color:rgb(244, 247, 247);
     background-color:rgb(37, 45, 204);
