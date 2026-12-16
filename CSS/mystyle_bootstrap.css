@@ -292,6 +292,22 @@ button:focus-visible,
   --bs-card-border-radius: var(--site-radius-lg);
 }
 .card-header { background-color: var(--site-surface-muted); }
+
+/* gutters in-between cards */
+<style>
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 20px; /* Adds a 20px gutter between rows and columns */
+  }
+
+  .card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+  }
+</style>
+
 /* Accordion panels: surfaces/borders and expanded/focus states; EDIT HERE (0.1): expanded panel tint opacity. */
 .accordion {
   --bs-accordion-bg: var(--site-surface);
@@ -399,7 +415,7 @@ body{
   width: min(600px, calc(100% - 2rem));
 }
 
-.work-accordion li {
+.work-accordion > li {
   list-style: none;
   margin: 20px 0;
   padding: 20px;
@@ -450,3 +466,4 @@ body{
 .work-accordion input[type="checkbox"]:checked + label::before {
   content: "−";
 }
+
