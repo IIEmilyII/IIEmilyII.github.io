@@ -404,66 +404,163 @@ h2{
    K. CUSTOM ADDITIONS - accordion formatting 
    (tutorial followed: https://www.youtube.com/watch?v=fSkhTd4rpDo)
    ======================================================================== */
-body{
-  background: #e3edf7;
-}
+  body{
+    background: #e3edf7;
+  }
+
+  .work-accordion {
+    margin: 60px auto;
+    padding: 0;
+    width: min(600px, calc(100% - 2rem));
+  }
+
+  .work-accordion > li {
+    list-style: none;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 6px 6px 10px -1px rgba(0, 0, 0, 0.15),
+                -6px 6px 10px -1px rgba(255, 255, 255, 0.7);
+  }
+
+  .work-accordion input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+  }
+
+  .work-accordion label {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+  .work-accordion label::before {
+    content: "+";
+    margin-right: 10px;
+    font-size: 20px;
+    color: #570497;
+  }
+
+  .work-accordion input[type="checkbox"]:focus-visible + label {
+    outline: 2px solid #570497;
+  }
+
+  .work-accordion .content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 10px;
+    color: #4b2b83;
+    line-height: 26px;
+    transition: max-height 0.5s, padding 0.5s;
+  }
+
+  .work-accordion input[type="checkbox"]:checked + label + .content {
+    max-height: 400px;
+    padding: 10px 10px 20px;
+  }
+
+  .work-accordion input[type="checkbox"]:checked + label::before {
+    content: "−";
+  }
 
 
-.work-accordion {
-  margin: 60px auto;
-  padding: 0;
-  width: min(600px, calc(100% - 2rem));
-}
 
-.work-accordion > li {
-  list-style: none;
-  margin: 20px 0;
-  padding: 20px;
-  border-radius: 10px;
-  background: #fff;
-  box-shadow: 6px 6px 10px -1px rgba(0, 0, 0, 0.15),
-              -6px 6px 10px -1px rgba(255, 255, 255, 0.7);
-}
+/* Formatting for the contact form */
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
 
-.work-accordion input[type="checkbox"] {
-  position: absolute;
-  opacity: 0;
-}
+  body{
+    font-family: 'outfit';
+    background: linear-gradient(#ffdad5, #fff7f9)
 
-.work-accordion label {
-  display: flex;
-  align-items: center;
-  padding: 10px;
-  font-size: 18px;
-  cursor: pointer;
-}
+  }
 
-.work-accordion label::before {
-  content: "+";
-  margin-right: 10px;
-  font-size: 20px;
-  color: #570497;
-}
+  .contact-container{
+    height: 100vh;
+    display: flex;
+    align items: center;
+    justify-content: space-evenly;
+  }
 
-.work-accordion input[type="checkbox"]:focus-visible + label {
-  outline: 2px solid #570497;
-}
+  .contact-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+  }
 
-.work-accordion .content {
-  max-height: 0;
-  overflow: hidden;
-  padding: 0 10px;
-  color: #4b2b83;
-  line-height: 26px;
-  transition: max-height 0.5s, padding 0.5s;
-}
+  .contact-left-title >h2{
+    font-weight: 600;
+    color: #a363aa;
+    font-size: 40px;
+    margin-bottom: 5px;
 
-.work-accordion input[type="checkbox"]:checked + label + .content {
-  max-height: 400px;
-  padding: 10px 10px 20px;
-}
+  }
 
-.work-accordion input[type="checkbox"]:checked + label::before {
-  content: "−";
-}
+  .contact-left-title hr{
+    border: none;
+    width: 120px;
+    height: 5px;
+    background-color: #a363aa;
+    border-radius: 10 px;
+    margin-bottom: 20px;
+  }
 
+  .contact-inputs{
+    width: 400px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    color: #666;
+    border-radius: 50px;
+  }
+
+  .contact-left textarea{
+    height: 140px;
+    padding-top: 15px;
+    border radius: 20px;
+  }
+
+  .contact-inputs:focus{
+    border: 2px solid #a363aa;
+  }
+
+  .contact-inputs::placeholder{
+    color: #a9a9a9;
+  }
+
+  .contact-left button{
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+    color: #fff;
+    gap: 10px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(270deg, #ff994f, #fa6d86);
+    cursor: pointer
+  }
+
+  .contact-left button img{
+    height: 25px;
+  }
+
+  .contact-right img{
+    width: 500px
+  }
+
+  @media (max-width:800px) {
+    .contact-inputs{
+      width: 80vw
+    }
+
+  }
