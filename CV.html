@@ -7,40 +7,70 @@
   <title>Bootstrap demo</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="css/mystyle_bootstrap.css">
-
-   <style>
-    .accordion {
-      max-width: 700px; /* Caps the width at 500px */
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      padding: 10px;
-      
-    }
-    </style>
+  <!-- importing font: Rambla (when you inspect it it says ".SF NS - idk why")-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orienta&family=Rambla:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 
 <body>
   <!-- bootstrap bundle install-->
       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
   
-  <!-- fetching the navbar -->
-    <script>
-      fetch('navbar.html')
-        .then(response => response.text())
-        .then(data => {
-          document.body.insertAdjacentHTML('afterbegin', data);
-        })
-        .catch(error => console.error('Error fetching navbar:', error));
-    </script>
+  
+  <!-- navigation bar-->
+  <section id="nav">
+  <nav class="navbar navbar-expand-lg custom-navbar navbar fixed-top" style="background-color: #5F4585;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="CV.html">EmOnTheWeb</a>
 
-  <!-- Title of Page-->
-    <h2 class="text-center pt-5 pb-2">Curriculum Vitae</h2>
-    <p style="text-align:center"> Some things I've done.</p>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="btn btn-primary" href="#Work Experience" role="button">Work Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-primary" href="#Internships & Awards" role="button">Internships & Awards</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-primary" href="#Education" role="button">Education</a>
+          </li>
+           <li class="nav-item">
+            <a class="btn btn-primary" href="#Professional Associations" role="button">Professional Associations</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-primary" href="#Professional Accreditations" role="button">Professional Accreditations</a>
+          </li>
+
+          <li class="nav-item dropdown">
+             <a class="btn btn-primary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Projects</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#Academic Projects">Academic</a></li>
+                <li><a class="dropdown-item" href="#Creative Projects">Creative</a></li>
+              </ul>
+          </li>
+          <li class="nav-item">
+              <a class="btn btn-contact" href="#Contact" role="button">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  </section>
+    
 
   <!-- Work Experience-->
     <section id="Work Experience">
-        <h2 class="text-center pt-5 pb-2">Work Experience</h2>
+        <h2 class="text-center mt-5 pt-5 pb-2 engraved-text">Work Experience</h2>
       <div>
         <ul class="work-accordion">
           <li>
@@ -87,7 +117,7 @@
 
   <!-- INTERNSHIPS & AWARDS-->
     <section id="Internships & Awards">
-      <h2 class="text-center pt-5 pb-2">Internships & Awards</h2>
+      <h2 class="text-center pt-5 pb-2 engraved-text">Internships & Awards</h2>
       <ul class="work-accordion">
         <li>
           <input type="checkbox" name="work-accordion" id="fifth">
@@ -110,7 +140,7 @@
 
     <!-- EDUCATION -->
     <section id="Education">
-      <h2 class="text-center pt-5 pb-2">Education</h2>
+      <h2 class="text-center pt-5 pb-2 engraved-text">Education</h2>
 
       <div class="row justify-content-center g-4">
         <div class="col-12 col-md-auto d-flex justify-content-center">
@@ -169,7 +199,7 @@
 
   <!-- Professional Associations-->
     <section id="Professional Associations">
-      <h2 class="text-center pt-5 pb-2">Professional Associations</h2>
+      <h2 class="text-center pt-5 pb-2 engraved-text">Professional Associations</h2>
 
       <div class="row justify-content-center align-items-stretch g-4">
         <div class="col-12 col-sm-auto d-flex justify-content-center">
@@ -206,9 +236,9 @@
       </div>
     </section>
 
-    <!-- Professional Accrediations-->
+  <!-- Professional Accrediations-->
     <section id="Professional Accreditations">
-      <h2 class="text-center pt-5 pb-2">Professional Accreditations</h2>
+      <h2 class="text-center pt-5 pb-2 engraved-text">Professional Accreditations</h2>
 
       <div class="row justify-content-center align-items-stretch g-4">
         <div class="col-12 col-sm-auto d-flex justify-content-center">
@@ -221,7 +251,7 @@
             >
             <div class="card-body d-flex align-items-center justify-content-center text-center">
               <a href="https://www.ala.org/educationcareers/accreditedprograms" class="card-link" target="_blank" rel="noopener">
-                Learn more about the ALA acccreditaiton
+                Learn more about the ALA acccreditation
               </a>
             </div>
           </div>
@@ -229,7 +259,90 @@
       </div>
     </section>
 
+  <!-- Projects-->
+  <!-- divider so each one takes up half the width on desktop-->
+  <div class="container">
+  <div class="row">
+    <div class="col-md-6">
+      <!--Left Column (50% width on desktop, 100% on mobile)-->
+      <!-- Creative Projects -->
+      <section id="Creative Projects">
+        <h2 class="text-center pt-5 pb-2 engraved-text">Creative Projects</h2>
+        <!-- Carousel -->
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators"
+                  data-bs-slide-to="0" class="active" aria-current="true"
+                  aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators"
+                  data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
 
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="d-block w-50 mx-auto"
+                src="Images/Creative Projects/Street Haul - Poster Final Version - For Print  copy.jpg"
+                alt="Street Haul film poster">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-50 mx-auto"
+                src="Images/Creative Projects/La muse poster.jpg"
+                alt="La Muse film poster">
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      </section>
+    </div>
+        <div class="col-md-6">
+          <!--Right Column (50% width on desktop, 100% on mobile)-->
+          <!-- Academic Projects-->
+           <section id="Academic Projects">
+               <h2 class="text-center pt-5 pb-2 engraved-text">Academic Projects</h2>
+               <div class="button-column d-flex flex-column align-itens-center gap-2">
+                 <a class="btn btn-primary" href="#" role="button">Anthropology</a>
+                 <a class="btn btn-primary" href="#" role="button">Communication Studies</a>
+                 <a class="btn btn-primary" href="#" role="button">Information Studies</a>
+                </div>
+
+           </section>
+
+        </div>
+      </div>
+    </div>
+
+  
+  <!-- Contact form (footer)-->
+  <footer>
+    <section id="Contact">
+        <div class="contact-container">
+          <form action="..." class="contact-left">
+            <div class="contact-left-title">
+              <h3>Get in Touch</h3>
+              <hr>
+            </div>
+              <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required>
+              <input type="email" name="email" placeholder="Your Email" class="contact-inputs" required>
+              <textarea name="message" placeholder="Your message" class="contact-inputs" required></textarea>
+              <button type="submit">Submit<img src="images/paper plane - white.png" alt="paper plane icon"></button>
+          </form>
+          <div class="contact-right">
+            <img src="images/Photographs/Dog in snow - IMG_7827 copy.JPG" alt="Cute dog looking straight into the camera, surrounded by a snowy background">
+          </div>
+        </div>
+     </section>
+    </footer>
 
 
 </body>
+
