@@ -19,14 +19,14 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 :root{
   /* Brand palette */
-  --site-primary: #c982ec; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #f545c3; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #4b2b83; /* EDIT: pressed/selected primary button colour */
-  --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #85aae8; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #475569; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #334155; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 100, 116, 139; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-primary: #5F4585; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #4267B8; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #4267B8; /* EDIT: pressed/selected primary button colour */
+  --site-primary-rgb: 95, 69, 133; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
+  --site-secondary: #2D0C07; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-secondary-hover: #4267B8 /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #4267B8; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 45, 12, 7; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
   --site-success: #198754; /* EDIT: success/confirmation status colour */
@@ -39,17 +39,18 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #c9b5ab; /* EDIT: overall page background */
-  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #212529; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #c8852e; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
+  --site-body-bg: #DDD7D3; /* EDIT: overall page background */
+  --site-surface: #5F4585; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #ddd7d3b6; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #2D0C07; /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #2d0c0793; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #2D0C07; /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #2D0C07; /* EDIT: cards, forms, tables and component borders */
+  --site-link: #5F4585;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #4267B8; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
+  
   --site-font: system-ui, -apple-system, "", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
   --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
@@ -165,11 +166,11 @@ button:focus-visible,
 }
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
 .btn-primary {
-  --bs-btn-color: #fff;
+  --bs-btn-color: #DDD7D3;
   --bs-btn-bg: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
-  --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: var(--site-primary-hover);
+  --bs-btn-hover-color: #DDD7D3;
+  --bs-btn-hover-bg: #2D0C07;
   --bs-btn-hover-border-color: var(--site-primary-hover);
   --bs-btn-focus-shadow-rgb: var(--site-primary-rgb);
   --bs-btn-active-color: #fff;
@@ -199,7 +200,7 @@ button:focus-visible,
   --bs-btn-color: #fff;
   --bs-btn-bg: var(--site-secondary);
   --bs-btn-border-color: var(--site-secondary);
-  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-color: #4267B8;
   --bs-btn-hover-bg: var(--site-secondary-hover);
   --bs-btn-hover-border-color: var(--site-secondary-hover);
   --bs-btn-active-color: #fff;
@@ -264,6 +265,9 @@ button:focus-visible,
   --bs-navbar-color: var(--site-text);
   --bs-navbar-hover-color: var(--site-primary);
   --bs-navbar-active-color: var(--site-primary);
+
+
+
 }
 .nav-link:hover, .nav-link:focus { color: var(--site-link-hover); }
 .nav-pills { --bs-nav-pills-border-radius: var(--site-radius); }
@@ -280,6 +284,8 @@ button:focus-visible,
   --bs-dropdown-link-active-color: #fff;
   --bs-dropdown-link-hover-color: var(--site-text);
 }
+
+
 
 
 /* ========================================================================
@@ -302,9 +308,10 @@ button:focus-visible,
   }
 
   .card {
-    background: #f4f4f4;
+    background: #ffffff;
     padding: 20px;
     border-radius: 8px;
+    box-shadow: #2D0C07 10, 10, 10, 10;
   }
 </style>
 
@@ -376,12 +383,6 @@ button:focus-visible,
 .site-shadow { box-shadow: var(--site-shadow); }
 .site-shadow-lg { box-shadow: var(--site-shadow-lg); }
 .site-radius-lg { border-radius: var(--site-radius-lg); }
-/* Optional footer style: background, muted text and top border. */
-.site-footer {
-  background-color: var(--site-surface-muted);
-  color: var(--site-text-muted);
-  border-top: 1px solid var(--site-border);
-}
 
 /* ========================================================================
    J. ACCESSIBILITY AND MOTION
@@ -396,17 +397,11 @@ button:focus-visible,
   }
 }
 
-h2{
-  color:#570497
-}
-
 /* ========================================================================
    K. CUSTOM ADDITIONS - accordion formatting 
    (tutorial followed: https://www.youtube.com/watch?v=fSkhTd4rpDo)
    ======================================================================== */
-  body{
-    background: #e3edf7;
-  }
+
 
   .work-accordion {
     margin: 60px auto;
@@ -419,9 +414,13 @@ h2{
     margin: 20px 0;
     padding: 20px;
     border-radius: 10px;
-    background: #fff;
-    box-shadow: 6px 6px 10px -1px rgba(0, 0, 0, 0.15),
+    background: #5F4585;
+    border-style: inset;
+           
+   /* box-shadow: 6px 6px 10px 6px rgba(0, 0, 0, 0.15),
                 -6px 6px 10px -1px rgba(255, 255, 255, 0.7);
+      text-shadow: 2px 3px 4px rgba(255, 255, 255, 0.35); */
+    
   }
 
   .work-accordion input[type="checkbox"] {
@@ -435,24 +434,25 @@ h2{
     padding: 10px;
     font-size: 18px;
     cursor: pointer;
+    color: #DDD7D3
   }
 
   .work-accordion label::before {
     content: "+";
     margin-right: 10px;
     font-size: 20px;
-    color: #570497;
+    color: #DDD7D3
   }
 
   .work-accordion input[type="checkbox"]:focus-visible + label {
-    outline: 2px solid #570497;
+    outline: 2px solid #DDD7D3;
   }
 
   .work-accordion .content {
     max-height: 0;
     overflow: hidden;
     padding: 0 10px;
-    color: #4b2b83;
+    color: #DDD7D3;
     line-height: 26px;
     transition: max-height 0.5s, padding 0.5s;
   }
@@ -475,16 +475,11 @@ h2{
     box-sizing: border-box;
     }
 
-  body{
-    font-family: 'outfit';
-    background: linear-gradient(#ffdad5, #fff7f9)
-
-  }
 
   .contact-container{
-    height: 100vh;
+    height: auto;
     display: flex;
-    align items: center;
+    align-items: center;
     justify-content: space-evenly;
   }
 
@@ -500,6 +495,7 @@ h2{
     color: #a363aa;
     font-size: 40px;
     margin-bottom: 5px;
+    margin-top: 50px;
 
   }
 
@@ -507,7 +503,7 @@ h2{
     border: none;
     width: 120px;
     height: 5px;
-    background-color: #a363aa;
+    background-color: #2D0C07;
     border-radius: 10 px;
     margin-bottom: 20px;
   }
@@ -519,22 +515,24 @@ h2{
     outline: none;
     padding-left: 25px;
     font-weight: 500;
-    color: #666;
-    border-radius: 50px;
+    color: #2d0c07ad;
+    border-radius: 10px;
+    background-color: #DDD7D3;
   }
 
   .contact-left textarea{
     height: 140px;
     padding-top: 15px;
-    border radius: 20px;
+    border-radius: 10px;
+    background-color: #DDD7D3;
   }
 
   .contact-inputs:focus{
-    border: 2px solid #a363aa;
+    border: 2px solid #2D0C07;
   }
 
   .contact-inputs::placeholder{
-    color: #a9a9a9;
+    color: #5f458596;
   }
 
   .contact-left button{
@@ -542,11 +540,11 @@ h2{
     align-items: center;
     padding: 15px 30px;
     font-size: 16px;
-    color: #fff;
+    color: #DDD7D3;
     gap: 10px;
     border: none;
-    border-radius: 50px;
-    background: linear-gradient(270deg, #ff994f, #fa6d86);
+    border-radius: 10px;
+    background: #2D0C07;
     cursor: pointer
   }
 
@@ -562,5 +560,56 @@ h2{
     .contact-inputs{
       width: 80vw
     }
+    .contact-right{
+      display: none;
+    }
 
   }
+
+  /* Carousel fromatting */
+
+
+/* =================================
+    engraved text effect for titles h1
+    (source: https://www.geeksforgeeks.org/web-templates/how-to-create-engraved-text-effect-using-html-and-css/) 
+========================================*/
+
+.engraved-text {
+  color: transparent;
+  background: #2D0C07;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: 2px 3px 4px rgba(255, 255, 255, 0.35);
+}
+
+footer {
+  background-color: #5F4585;
+}
+
+/* footer padding */
+footer {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  margin-bottom: 0rem;
+}
+
+
+/*===============
+No longer revelant because removed - it make the website feel less professional
+===========================*/
+
+.big-title{
+  color: #DDD7D3;
+  font-family: ".SF NS", sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 0.19rem;
+  display: table;
+  margin: 1rem auto;
+  padding: 20rem 10rem;
+  border: 2px solid #2D0C07;
+  border-radius: 12px;
+  background-color: #2D0C07;
+
+}
+
