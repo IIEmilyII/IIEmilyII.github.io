@@ -51,7 +51,7 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
 
   /* Fonts and sizing */
   
-  --site-font: system-ui, -apple-system, "", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-font: alata, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
   --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
@@ -333,9 +333,9 @@ button:focus-visible,
 }
 /* List groups: border and selected item primary highlight. */
 .list-group {
-  --bs-list-group-border-color: var(--site-border);
-  --bs-list-group-active-bg: var(--site-primary);
-  --bs-list-group-active-border-color: var(--site-primary);
+  --bs-list-group-border-color: none;
+  --bs-list-group-active-bg none:
+  --bs-list-group-active-border-color: none;
 }
 
 /* ========================================================================
@@ -613,3 +613,12 @@ No longer revelant because removed - it make the website feel less professional
 
 }
 
+.job-details{
+  font-family: orienta, arial, sans-serif;
+}
+
+.job-details .list-group-item {
+  background-color: #4c386bfe;
+  color: #c3beba;
+  font-size: 0.90rem
+}
