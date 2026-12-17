@@ -10,7 +10,7 @@
   <!-- importing font: Rambla (when you inspect it it says ".SF NS - idk why")-->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orienta&family=Rambla:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Lunasima:wght@400;700&family=Orienta&family=Rambla:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -77,7 +77,7 @@
             <input type="checkbox" name="work-accordion" id="first">
             <label for="first">Reference Librarian</label>
             <div class="content">
-              <ul class="list-group">
+              <ul class="list-group job-details">
                 <li class="list-group-item"> 2026 - Present</li>
                 <li class="list-group-item"> Cote Saint-Luc Public Library</li>
                 <li class="list-group-item"> 
@@ -261,7 +261,7 @@
 
   <!-- Projects-->
   <!-- divider so each one takes up half the width on desktop-->
-  <div class="container">
+    <div class="container pb-5">
   <div class="row">
     <div class="col-md-6">
       <!--Left Column (50% width on desktop, 100% on mobile)-->
@@ -322,15 +322,17 @@
     </div>
 
   
-  <!-- Contact form (footer)-->
+  <!-- Contact form (footer)
+        (source: https://www.youtube.com/watch?v=-HeadgoqJ7A)-->
   <footer>
     <section id="Contact">
         <div class="contact-container">
-          <form action="..." class="contact-left">
+          <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
             <div class="contact-left-title">
               <h3>Get in Touch</h3>
               <hr>
             </div>
+              <input type="hidden" name="access_key" value="4f656bc6-7239-418f-ac9d-8063a44db70d">
               <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required>
               <input type="email" name="email" placeholder="Your Email" class="contact-inputs" required>
               <textarea name="message" placeholder="Your message" class="contact-inputs" required></textarea>
