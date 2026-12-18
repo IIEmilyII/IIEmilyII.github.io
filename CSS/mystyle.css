@@ -1,39 +1,232 @@
 
-/*========================================
-CONTACT BUTTON
-=========================================*/
 
-.btn-contact{
-  --bs-btn-color: #fff;
-  --bs-btn-bg: var(--site-secondary);
-  --bs-btn-border-color: var(--site-secondary);
-  --bs-btn-hover-color: #4267B8;
-  --bs-btn-hover-bg: var(--site-secondary-hover);
-  --bs-btn-hover-border-color: var(--site-secondary-hover);
-  --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: var(--site-secondary-active);
-  --bs-btn-active-border-color: var(--site-secondary-active);
-  --bs-btn-disabled-color: #fff;
-  --bs-btn-disabled-bg: var(--site-secondary);
-  --bs-btn-disabled-border-color: var(--site-secondary);
-}
-/* Outlined secondary button: outlined, hover, selected and disabled; uses Section A. EDIT HERE: #fff label contrast. */
-.btn-outline-contact {
-  --bs-btn-color: var(--site-secondary);
-  --bs-btn-border-color: var(--site-secondary);
-  --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: var(--site-secondary-hover);
-  --bs-btn-hover-border-color: var(--site-secondary-hover);
-  --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: var(--site-secondary-active);
-  --bs-btn-active-border-color: var(--site-secondary-active);
-  --bs-btn-disabled-color: var(--site-secondary);
-  --bs-btn-disabled-bg: transparent;
-  --bs-btn-disabled-border-color: var(--site-secondary);
-}
+/* ========================================================================
+    ENGRAVED TEXT EFFECT (for titles h2)
+    (source: https://www.geeksforgeeks.org/web-templates/how-to-create-engraved-text-effect-using-html-and-css/) 
+  ======================================================================== */
+
+  .engraved-text {
+      color: transparent;
+      background: #2D0C07;
+      -webkit-background-clip: text;
+      background-clip: text;
+      text-shadow: 2px 3px 4px rgba(255, 255, 255, 0.35);
+   }
+
+/* ========================================================================
+    ACCORDION GENERAL FORMATTING
+    (tutorial followed: https://www.youtube.com/watch?v=fSkhTd4rpDo)
+  ======================================================================== */
+
+  .work-accordion {
+      margin: 60px auto;
+      padding: 0;
+      width: min(600px, calc(100% - 2rem));
+  }
+
+  .work-accordion > li {
+      list-style: none;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 10px;
+      background: #5F4585;
+      border-style: inset;
+  }
+
+  .work-accordion input[type="checkbox"] {
+      position: absolute;
+      opacity: 0;
+  }
+
+  .work-accordion label {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      color: #DDD7D3
+  }
+
+  .work-accordion label::before {
+      content: "+";
+      margin-right: 10px;
+      font-size: 20px;
+      color: #DDD7D3
+  }
+
+  .work-accordion input[type="checkbox"]:focus-visible + label {
+      outline: 2px solid #DDD7D3;
+  }
+
+  .work-accordion input[type="checkbox"]:checked + label + .content {
+      max-height: 400px;
+      padding: 10px 10px 20px;
+  }
+
+  .work-accordion input[type="checkbox"]:checked + label::before {
+      content: "−";
+  }
+
+  /* ========================================================================
+    ACCORDION - CONTENT
+  ======================================================================== */
+    .work-accordion .content {
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 10px;
+            color: #DDD7D3;
+            line-height: 26px;
+            transition: max-height 0.5s, padding 0.5s;
+    }
+
+  /* ========================================================================
+    ACCORDION - JOB DETAILS
+  ======================================================================== */
+
+    .job-details{
+          font-family: orienta, arial, sans-serif;
+          font-size: 18px;
+    }
+
+    .job-details .list-group-item {
+          background-color: #4c386bfe;
+          color: #c3beba;
+          font-size: 16px
+    }
+
+/* ========================================================================
+    CONTACT FORM
+
+======================================================================== */
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+
+  .contact-container{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+
+  .contact-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+  }
+
+  .contact-left-title >h2{
+    font-weight: 600;
+    color: #a363aa;
+    font-size: 40px;
+    margin-bottom: 5px;
+    margin-top: 50px;
+
+  }
+
+  .contact-left-title hr{
+    border: none;
+    width: 120px;
+    height: 5px;
+    background-color: #2D0C07;
+    border-radius: 10 px;
+    margin-bottom: 20px;
+  }
+
+  .contact-inputs{
+    width: 400px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    color: #2d0c07ad;
+    border-radius: 10px;
+    background-color: #DDD7D3;
+  }
+
+  .contact-left textarea{
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 10px;
+    background-color: #DDD7D3;
+  }
+
+  .contact-inputs:focus{
+    border: 2px solid #2D0C07;
+  }
+
+  .contact-inputs::placeholder{
+    color: #5f458596;
+  }
+
+  .contact-left button{
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+    color: #DDD7D3;
+    gap: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #2D0C07;
+    cursor: pointer
+  }
+
+  .contact-left button img{
+    height: 25px;
+  }
+
+  .contact-right img{
+    width: min(500px, 40vw);
+  }
+
+  @media (max-width:1000px) {
+    .contact-inputs{
+      width: 80vw
+    }
+    .contact-right{
+      display: none;
+    }
+
+  }
 
 
-footer {
-  background-color: #5F4585;
-  padding: 2rem;
+/* ========================================================================
+    FOOTER FORMATTING
+
+  ======================================================================== */
+
+  footer {
+      width: 100vw;
+      max-width: 100vw;
+      margin-left: calc(50% - 50vw);
+      margin-right: 0;
+      box-sizing: border-box;
+      background-color: #5F4585;
+      padding: 2rem;
+      overflow-x: hidden;
+  }
+
+/* ==================================
+  fixed weird wide gap that was appearing to the righ of the footer
+=================================== */
+  html,
+    body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+/* ==================================
+making sure I have minimum font size of 16px 
+=================================== */
+  html {
+  /* clamp(minimum, preferred, maximum) */
+  font-size: clamp(16px);
 }
