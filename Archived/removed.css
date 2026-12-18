@@ -1,0 +1,19 @@
+
+/*===============
+No longer revelant because removed - it made the website feel less professional
+===========================*/
+
+.big-title{
+  color: #DDD7D3;
+  font-family: ".SF NS", sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 0.19rem;
+  display: table;
+  margin: 1rem auto;
+  padding: 20rem 10rem;
+  border: 2px solid #2D0C07;
+  border-radius: 12px;
+  background-color: #2D0C07;
+
+}
