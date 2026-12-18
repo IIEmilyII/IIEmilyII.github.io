@@ -300,7 +300,7 @@ button:focus-visible,
 .card-header { background-color: var(--site-surface-muted); }
 
 /* gutters in-between cards */
-<style>
+
   .card-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
@@ -313,7 +313,7 @@ button:focus-visible,
     border-radius: 8px;
     box-shadow: #2D0C07 10, 10, 10, 10;
   }
-</style>
+
 
 /* Accordion panels: surfaces/borders and expanded/focus states; EDIT HERE (0.1): expanded panel tint opacity. */
 .accordion {
@@ -332,10 +332,9 @@ button:focus-visible,
   --bs-modal-border-color: var(--site-border);
 }
 /* List groups: border and selected item primary highlight. */
+
 .list-group {
   --bs-list-group-border-color: none;
-  --bs-list-group-active-bg none:
-  --bs-list-group-active-border-color: none;
 }
 
 /* ========================================================================
